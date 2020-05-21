@@ -1,6 +1,4 @@
-Gaia is written in TypeScript, built using only vanilla React and a dash of CSS to make it all pretty.
 The core of Gaia is of course the canvas itself, which is a plain old HTML5 Canvas.
-No additional libraries, no extra toolsets---we needed the kind of flexibility that only comes with rolling our own stuff.
 
 ## Drawing on the canvas
 
