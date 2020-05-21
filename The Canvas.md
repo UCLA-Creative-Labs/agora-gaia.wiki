@@ -14,21 +14,35 @@ Adding things like changing the thickness or the color of a stroke is as simple 
 
 And boom.
 You can draw on your canvas, easy as pie.
-But if you stop there, you end up with a stroke that looks like this:
+But if you stop there, you end up with strokes that looks like this:
 
 ![Jittery curve](images/smooth0thin2.png)
 
 Now this one's not _bad_ by any means, but it's got that telltale jitter of a mouse-drawn stroke, and we'd rather avoid that.
 Not convinced that that's a problem?
-Take a look at what happens when you bump up the thickness of a line:
+Take a look at what happens when you bump up the thickness of a stroke:
 
 ![Broken thick curve](images/smooth0fat.png)
 
 We need to do better.
 Which we do.
-Enter [quadratic Bézier curves](https://www.wikiwand.com/en/B%C3%A9zier_curve#/Quadratic_B%C3%A9zier_curves).
+Enter [quadratic Bézier curves](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Quadratic_B%C3%A9zier_curves).
 
 If you don't feel like going through the linked section of a Wikipedia article, just know that a quadratic Bézier curve has a starting point, an endpoint, and a control point which defines the curvature of the corresponding curve.
+
+Instead of just drawing lines from point to point, what if we drew curves instead? 
+That way, we could smoothly link adjacent points, and if we skipped a couple points instead of going for singly-adjacent ones, we could smooth out those deadly mouse jitters.
+
+The simplest kind of curve we can use is the quadratic Bézier curve, which has one fewer point than its cubic counterpart.
+We can take two "adjacent" (term loosely used) points `(x1, y1)` and `(x2, y2)` and use their midpoint, defined as `((x1 + x2)/2 , (y1 + y2)/2)`, as the third.
+But which one should be the control point?
+
+One might assume that the midpoint be the control point and the two points on the path be the start and end points.
+Unfortunately, one would be mistaken, because that would lead to this:
+
+![Blocky curve](images/smooth1thin2bad.png)
+
+Which is the _opposite_ of what we're trying to achieve.
 
 ## Seeing things
 
