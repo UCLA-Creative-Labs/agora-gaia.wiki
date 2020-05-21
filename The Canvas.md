@@ -48,7 +48,7 @@ The trick is simple: have the midpoint of A and B be the _endpoint_ of the curve
 This way, the curve might not pass through each point exactly, but each curve will feed into the next smoothly.
 Sure enough, we end up with these:
 
-![Smooth thin curve](images/smooth2thin.png) ![Smooth fat curve](images/smooth1fat.png)
+![Smooth thin curve](images/smooth2thin2.png) ![Smooth fat curve](images/smooth1fat.png)
 
 Perfect.
 The source code for this can be found in the `drawCurveFromCoordPath` function in `src/utils/PaintUtils.ts`.
