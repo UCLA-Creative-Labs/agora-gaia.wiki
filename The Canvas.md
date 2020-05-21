@@ -60,7 +60,7 @@ Of course, it's hard to do this kind of approximation and conversion while the u
 The only issue here is that while the user's mouse button is down, lines are still being drawn to the canvas.
 We need a way to somehow get rid of these temporary strokes.
 
-## A way to get rid of those temporary strokes
+### A way to get rid of those temporary strokes
 
 Technically two ways.
 
@@ -82,6 +82,6 @@ The viewport, on the other hand, has a width and height less than or equal to th
 Each update, like a new stroke, is drawn to the buffer, and then the buffer as a whole is drawn to the viewport.
 
 In this way, we decouple drawing updates from "physical" changes to the onscreen canvas itself, including resizing the window or trying to pan across the canvas.
-If we had a single canvas, then every such change would require the canvas to redraw every stroke (which, as explained in **Drawing on the canvas** below, would slow down fast as the number of strokes on screen increases).
+If we had a single canvas, then every such change would require the canvas to redraw every stroke (which, as explained in **Drawing on the canvas** above, would slow down fast as the number of strokes on screen increases).
 Instead, the buffer need only draw once for each update, and the viewport can run around to its heart's content.
 
