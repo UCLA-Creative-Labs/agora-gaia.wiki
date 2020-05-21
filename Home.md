@@ -1,0 +1,3 @@
+Welcome to Agora Gaia!
+
+Named for the Earth deity of Greek mythology, **Gaia** is the frontend of Agora, for ✧･ﾟ✧_it is the frontend that forms the ground upon which this place of gathering lies_*✧･ﾟ. (Was that sufficiently pretentious? We are programmers, after all.)
