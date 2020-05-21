@@ -40,7 +40,7 @@ Unfortunately, one would be mistaken, because that would lead to this:
 
 ![Blocky curve](images/smooth1thin2bad.png)
 
-It's smoother, sure, but weirdly blocky, which is the _opposite_ of what we're trying to achieve.
+That is to say, nothing happens.
 The mistake made here is that for a quadratic Bézier curve, having the midpoint between the start and end points be the control point means you're essentially just drawing a straight line.
 What we need is to somehow have one curve smoothly join into another curve.
 
