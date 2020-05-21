@@ -22,7 +22,7 @@ Now this one's not _bad_ by any means, but it's got that telltale jitter of a mo
 Not convinced that that's a problem?
 Take a look at what happens when you bump up the thickness of a line:
 
-![Broken thick curve](smooth0fat.png)
+![Broken thick curve](images/smooth0fat.png)
 
 We need to do better.
 Which we do.
